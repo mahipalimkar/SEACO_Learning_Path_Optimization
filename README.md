@@ -1,70 +1,55 @@
-# Getting Started with Create React App
+# 🎓 SEACO Learning Path Recommender
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-square&logo=Streamlit&logoColor=white)](https://streamlit.io/)
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-square&logo=python&logoColor=white)](https://python.org)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-square)](LICENSE)
 
-## Available Scripts
+A sophisticated web application that implements the **Saltatory Evolution Ant Colony Optimization (SEACO)** algorithm for personalized learning path recommendations using real educational data from the Open University Learning Analytics Dataset (OULAD).
 
-In the project directory, you can run:
+## 📖 Overview
 
-### `npm start`
+This project addresses the critical challenge of "information overload" and "learning lost" in online education by providing intelligent, personalized learning path recommendations. Traditional learning platforms often offer generic recommendations, but our solution leverages advanced optimization techniques to create customized learning sequences that adapt to individual learner characteristics.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 🔬 Key Innovation
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+The core innovation is the **SEACO algorithm**, which enhances the traditional Ant Colony Optimization by:
+- **Predictive pheromone evolution** using historical data mining
+- **Domain knowledge injection** for optimal path prediction  
+- **Reduced invalid search** in early algorithm stages
+- **Faster convergence** and **higher solution quality**
 
-### `npm test`
+## 🚀 Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **🧠 Intelligent Path Optimization**: Uses bio-inspired SEACO algorithm for optimal learning sequence generation
+- **🎯 Personalized Recommendations**: Adapts to individual learner characteristics (education level, learning load, expected volume)
+- **📊 Interactive Visualization**: Real-time comparison of ACO vs SEACO performance
+- **⚡ Real-time Configuration**: User can experiment with different parameter values though the UI
+- **📈 Performance Analytics**: Comprehensive metrics and convergence analysis
+- **🎓 OULAD Integration**: Built on real educational data from Open University
 
-### `npm run build`
+## 🛠️ Installation
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Prerequisites
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Python 3.8 or higher
+- pip (Python package manager)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Step-by-Step Setup
 
-### `npm run eject`
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/mahipalimkar/SEACO_Learning_Path_Optimization.git
+   cd SEACO_Learning_Path_Optimization
+2. **Create virtual environment and install required packages**
+    ```bash
+    python -m venv venv
+    venv\Scripts\activate
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+    # Install required packages
+    pip install -r requirements.txt
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+3. **Download the required csv files from the dataset folder**
+4. **Run the application by starting the streamlit server**
+    ```bash
+    streamlit run seaco_with_ui.py
+5. **You can now view your Streamlit app in your browser and see the results**
