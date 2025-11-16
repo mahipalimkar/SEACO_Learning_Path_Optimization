@@ -50,7 +50,7 @@ if 'results' not in st.session_state:
 
 # Title
 st.markdown('<div class="main-header">🎓 SEACO Learning Path Recommender</div>', unsafe_allow_html=True)
-st.markdown('<div class="sub-header">Personalized Learning Path Optimization using  Saltatory Evolution Ant Colony Optimization</div>', unsafe_allow_html=True)
+st.markdown('<div class="sub-header">Personalized Learning Path Optimization using  Saltatory Enhanced Ant Colony Optimization</div>', unsafe_allow_html=True)
 
 # Sidebar - Configuration
 st.sidebar.title("⚙️ Configuration")
@@ -557,7 +557,7 @@ else:
         st.write("""
         ### SEACO Learning Path Recommender
         
-        This application implements a **Saltatory Evolution Ant Colony Optimization (SEACO)** algorithm 
+        This application implements a **Saltatory Enhanced Ant Colony Optimization (SEACO)** algorithm 
         for personalized learning path recommendations using the **Open University Learning Analytics Dataset (OULAD)**.
         
         #### Key Features:
